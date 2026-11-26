@@ -1,0 +1,193 @@
+
+/*Home page*/
+.menubar {
+  background-color: black;
+  padding: 15px;
+  text-align: center  ;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+  margin: 15px;
+}
+
+a:hover {
+  color: aqua;
+  
+}
+
+.home {
+  text-align: center;
+  padding: 30px;
+
+}
+
+.home p {
+  font-size: 18px;
+
+}
+
+.home img {
+    width: 1000px;
+    height: 500px;
+}
+body {
+    background-color: lightblue;
+}
+
+body {
+
+  font-family: Arial;
+}
+
+
+/*About page*/
+.about {
+    width: 90%;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.about h1 {
+    text-align: center;
+    font-size: 35px;
+    color: #222;
+    margin-bottom: 30px;
+}
+
+h1 {
+  text-align: center;
+
+}
+
+.content {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.content img {
+    width: 400px;
+    height: 350px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.info {
+    flex: 1;
+}
+
+
+.info h2 {
+    color: #222;
+    margin-top: 10px;
+    font-size: 24px;
+}
+
+.info p {
+    color: #555;
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: justify;
+}
+
+/*register form*/
+
+.register-form {
+    width: 500px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+}
+
+.register-form table {
+    width: 100%;
+}
+
+.register-form td {
+    padding: 8px;
+}
+
+.register-form input {
+    padding: 5px;
+}
+
+.register-form input[type="submit"] {
+    display: block;
+    margin: 15px auto;
+}
+
+/* loginpage*/
+
+.login-form {
+    width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+}
+
+.login-form table {
+    width: 100%;
+}
+
+.login-form td {
+    padding: 8px;
+}
+
+.login-form input {
+    padding: 5px;
+}
+
+.login-form input[type="submit"] {
+    margin: 15px auto;
+}
+
+/* contactpage*/
+h2, h3 {
+    text-align: center;
+}
+
+body {
+    text-align: center;
+}
+
+iframe {
+    margin: 20px;
+}
+
+/*product*/
+
+
+/* Product Page */
+
+h2 {
+    text-align: center;
+}
+
+.products {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin: 30px;
+}
+
+.product {
+    background-color: white;
+    padding: 15px;
+    text-align: center;
+    width: 200px;
+}
+
+.product img {
+    width: 150px;
+    height: 150px;
+}
+
+.product button {
+    background-color: black;
+    color: white;
+    padding: 8px;
+    border: none;
+}
+
